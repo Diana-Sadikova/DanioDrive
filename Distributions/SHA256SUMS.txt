@@ -1,4 +1,0 @@
-791d6c2eeb11402a2ac2e775eff93e25fd04a579473023eaf95640b75b7141b2  DanioDrive-1.7.0-EN-Setup.exe
-cbaaf7836d5d62c949ce1c13d2b998413761b2713c0afe318f07d36e027055f6  DanioDrive-1.7.0-EN-source.zip
-0e4c97ca708f20a45c5bece782633ea0ade69147fb851f55efffa770bfcacf85  DanioDrive-1.7.0-RU-Setup.exe
-99eb1dfcf3559d3f994df6261f20073cda45fd4cc0e31b8d537a5935bb28a0c9  DanioDrive-1.7.0-RU-source.zip

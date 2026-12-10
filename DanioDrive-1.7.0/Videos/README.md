@@ -1,5 +1,7 @@
 # Example recordings and settings
 
+[Illustrated user guide](../User-Guide.en.pdf)
+
 [Русская инструкция](README.ru.md)
 
 Open the original in DanioDrive or watch the full tracking preview in a media player. Every preview linked below has English captions. Counts indicate how many frames have an automatic coordinate.
@@ -31,7 +33,7 @@ Choose **Square arena**, **Darker than background** and **Fixed camera**. Mark t
 
 ## Reference data
 
-To replay all five inputs and both square settings, use `replay.py --language EN` with the output-folder argument described in the [main guide](../README.md). The six English CSVs and geometry files are in [Reference/EN](Reference/EN/). Trajectories use semicolons. `x_frame_px` and `y_frame_px` are source-pixel coordinates. A missing coordinate is an empty field. [Machine-readable settings](settings.json) · [Verification results](verification.json)
+To replay all five inputs and both square settings, use `replay.py --language EN` with the output-folder argument described in the [illustrated user guide, page 9](../User-Guide.en.pdf). The six English CSVs and geometry files are in [Reference/EN](Reference/EN/). Trajectories use semicolons. `x_frame_px` and `y_frame_px` are source-pixel coordinates. A missing coordinate is an empty field. [Machine-readable settings](settings.json) · [Verification results](verification.json)
 
 ## Sources and rights
 

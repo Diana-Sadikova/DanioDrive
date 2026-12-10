@@ -1,13 +1,5 @@
-DanioDrive 1.7.0 — start here
+DanioDrive 1.7.0
 
-To run the program
-Extract DanioDrive-1.7.0-zenodo.zip to a writable folder. Open the DanioDrive-1.7.0 folder and double-click Start-EN.cmd. On a new Windows 10/11 x64 computer, first install 64-bit CPython 3.14 with Tcl/Tk and the Windows Python Launcher. Internet access is needed on the first start to install the versions in requirements.txt. Start-RU.cmd opens the Russian edition.
+Open User-Guide.en.pdf in this folder for the illustrated guide. Pages 1–3 take you from Start-EN.cmd to a saved Liu S2 result. Pages 4–5 show how to set up the annular Danio-turn recording and inspect its reversal.
 
-To try a video
-Open an -original.mp4 from Videos in the program. The four numbered folders 01–04 contain annular recordings; 05-Liu-S2 contains the square recording. Read Videos/README.md for the exact settings. That guide links to an English-captioned preview for every recording. For Liu S2 choose Square arena, Darker than background and Fixed camera. Compare the standard detector with Track dark fish silhouette.
-
-To check the result
-Videos/Reference/EN contains six complete English trajectories and their arena settings. The square input has two reference runs. The command in README.md repeats the runs using the English edition and checks each trajectory against its SHA-256 reference. For details about each control, open RELEASE-CHECK.en.md.
-
-Credits and permissions
-The software is GPL-3.0-or-later. Diana G. Sadikova licenses her two one-minute zebrafish clips and their annotated previews under CC BY 4.0. The source and license of each third-party video are listed in Videos/README.md. Use CITATION.cff when citing the software.
+Русское руководство — User-Guide.ru.pdf.

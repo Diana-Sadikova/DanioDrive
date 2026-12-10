@@ -1,5 +1,5 @@
 # DanioDrive 1.7.0
-
+[![DOI](https://zenodo.org/badge/github/1491111229.svg)](https://doi.org/10.5281/zenodo.25062602)
 DanioDrive отслеживает одну рыбу при съёмке сверху в кольцевой или квадратной арене.
 
 **[Открыть руководство со скриншотами](User-Guide.ru.pdf)** · [English user guide](User-Guide.en.pdf)

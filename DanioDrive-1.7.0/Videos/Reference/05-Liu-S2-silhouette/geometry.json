@@ -1,0 +1,31 @@
+{
+  "arena": "rectangle",
+  "corners_px": [
+    [
+      43.0,
+      0.0
+    ],
+    [
+      305.0,
+      1.0
+    ],
+    [
+      305.0,
+      283.0
+    ],
+    [
+      45.0,
+      287.0
+    ]
+  ],
+  "band_percent": 20.0,
+  "polarity": "dark",
+  "fixed_camera": true,
+  "search_margin_px": 0.0,
+  "dark_silhouette": true,
+  "program": "DanioDrive",
+  "version": "1.7.0",
+  "source_file": "liu-s2-original.mp4",
+  "frame_width": 352,
+  "frame_height": 288
+}

@@ -1,0 +1,10 @@
+# Author's name in Russian: Диана Габдельфартовна Садикова
+cff-version: "1.2.0"
+message: "If you use DanioDrive in your research, please cite this software."
+type: software
+title: "DanioDrive"
+version: "1.7.0"
+authors:
+  - family-names: "Sadikova"
+    given-names: "Diana G."
+license: GPL-3.0-or-later

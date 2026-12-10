@@ -1,0 +1,174 @@
+[
+  {
+    "folder": "01-S9",
+    "video": "s9-original.mp4",
+    "sha256": "755318267861d24a192f8a06b41aa2c9eb20d7edecff2be3894300ea4733e4e6",
+    "width": 720,
+    "inner": [
+      323.2,
+      291.8,
+      121
+    ],
+    "outer": {
+      "shape": "ellipse",
+      "coords_px": [
+        331.5,
+        294.5,
+        232.5,
+        252.5
+      ],
+      "search_margin_px": 8.0
+    },
+    "dark": true,
+    "reference_csv_sha256": "0c9cf3bae03812ae65c222cf44f6d952142d910d45c1c160cb03d1bba04cd200",
+    "case": "01-S9",
+    "arena": "annular",
+    "reference_sha256_by_language": {
+      "EN": "dc037bc28845254ca2a4deec36bac5b8fb25f06b2d3feb46fe01f20c0aedff38",
+      "RU": "0c9cf3bae03812ae65c222cf44f6d952142d910d45c1c160cb03d1bba04cd200"
+    }
+  },
+  {
+    "folder": "02-Cory",
+    "video": "cory-original.mp4",
+    "sha256": "3d68726b337b26577e7f5cf2a334e7e6808ac5522d6696066bb4926bfff4c495",
+    "width": 1280,
+    "inner": [
+      563.1,
+      337.9,
+      69
+    ],
+    "outer": {
+      "shape": "ellipse",
+      "coords_px": [
+        586.5,
+        367.0,
+        320.5,
+        313.0
+      ],
+      "search_margin_px": 8.0
+    },
+    "dark": true,
+    "reference_csv_sha256": "669fe40a511f2ff26378458201fbf5a495e93143e0758867a2e377cabc53cac3",
+    "case": "02-Cory",
+    "arena": "annular",
+    "reference_sha256_by_language": {
+      "EN": "8e1249ccd952e5d61b174abdc65faed52edc6c999cefd1a1693208101f3be9a8",
+      "RU": "669fe40a511f2ff26378458201fbf5a495e93143e0758867a2e377cabc53cac3"
+    }
+  },
+  {
+    "folder": "03-Danio-turn",
+    "video": "turn-original.mp4",
+    "sha256": "622418bc8962d5d402523769f3ef3dccad22d4eba21ad10236ebf0018be96a16",
+    "width": 864,
+    "inner": [
+      449,
+      253,
+      163.2
+    ],
+    "outer": null,
+    "dark": false,
+    "reference_csv_sha256": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4",
+    "case": "03-Danio-turn",
+    "arena": "annular",
+    "reference_sha256_by_language": {
+      "EN": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4",
+      "RU": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4"
+    }
+  },
+  {
+    "folder": "04-Danio-slow-swim",
+    "video": "slow-swim-original.mp4",
+    "sha256": "9193434103be242cea2e43782977118da9d76c149fbe085f5ff39e5949a241a9",
+    "width": 864,
+    "inner": [
+      503,
+      245,
+      179.2
+    ],
+    "outer": null,
+    "dark": false,
+    "reference_csv_sha256": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb",
+    "case": "04-Danio-slow-swim",
+    "arena": "annular",
+    "reference_sha256_by_language": {
+      "EN": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb",
+      "RU": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb"
+    }
+  },
+  {
+    "case": "05-Liu-S2-standard",
+    "folder": "05-Liu-S2",
+    "video": "liu-s2-original.mp4",
+    "sha256": "98b6a14ac90cbfbcefbf29154b67e8018cc56d6f590261ad07aedf124d0e08fa",
+    "arena": "square",
+    "width": 352,
+    "height": 288,
+    "corners": [
+      [
+        43.0,
+        0.0
+      ],
+      [
+        305.0,
+        1.0
+      ],
+      [
+        305.0,
+        283.0
+      ],
+      [
+        45.0,
+        287.0
+      ]
+    ],
+    "band_percent": 20.0,
+    "polarity": "dark",
+    "fixed_camera": true,
+    "search_margin_px": 0.0,
+    "dark_silhouette": false,
+    "reference_csv_sha256": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75",
+    "reference_sha256_by_language": {
+      "EN": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75",
+      "RU": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75"
+    }
+  },
+  {
+    "case": "05-Liu-S2-silhouette",
+    "folder": "05-Liu-S2",
+    "video": "liu-s2-original.mp4",
+    "sha256": "98b6a14ac90cbfbcefbf29154b67e8018cc56d6f590261ad07aedf124d0e08fa",
+    "arena": "square",
+    "width": 352,
+    "height": 288,
+    "corners": [
+      [
+        43.0,
+        0.0
+      ],
+      [
+        305.0,
+        1.0
+      ],
+      [
+        305.0,
+        283.0
+      ],
+      [
+        45.0,
+        287.0
+      ]
+    ],
+    "band_percent": 20.0,
+    "polarity": "dark",
+    "fixed_camera": true,
+    "search_margin_px": 0.0,
+    "dark_silhouette": true,
+    "reference_csv_sha256": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957",
+    "reference_sha256_by_language": {
+      "EN": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957",
+      "RU": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957"
+    }
+  }
+]

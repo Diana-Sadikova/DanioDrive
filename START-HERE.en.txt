@@ -1,0 +1,17 @@
+DanioDrive 1.7.0 — start here
+
+To run the program
+Extract DanioDrive-1.7.0-zenodo.zip to a writable folder. Open the DanioDrive-1.7.0 folder and double-click Start-EN.cmd. On a new Windows 10/11 x64 computer, first install 64-bit CPython 3.14 with Tcl/Tk and the Windows Python Launcher. Internet access is needed on the first start to install the versions in requirements.txt. Start-RU.cmd opens the Russian edition.
+
+To try a video
+Open an -original.mp4 from Videos in the program. The four numbered folders 01–04 contain annular recordings; 05-Liu-S2 contains the square recording. Read Videos/README.md for the exact settings. That guide links to an English-captioned preview for every recording. For Liu S2 choose Square arena, Darker than background and Fixed camera. Compare the standard detector with Track dark fish silhouette.
+
+To check the result
+Videos/Reference/EN contains six complete English trajectories and their arena settings. The square input has two reference runs. The command in README.md repeats the runs using the English edition and checks each trajectory against its SHA-256 reference. For details about each control, open RELEASE-CHECK.en.md.
+
+Credits and permissions
+The software is GPL-3.0-or-later. Diana G. Sadikova licenses her two one-minute zebrafish clips and their annotated previews under CC BY 4.0. The source and license of each third-party video are listed in Videos/README.md. Use CITATION.cff when citing the software.
+
+
+For the author preparing the Zenodo deposit
+Upload DanioDrive-1.7.0-zenodo.zip. The SHA256SUMS.txt beside it identifies the archive. The all-in-one ZIP contains both source editions and the examples. ZENODO-METADATA.en.txt contains the English text for the deposit. The Distributions folder holds the separate English and Russian source ZIPs and local Windows installers. Their filenames, intended uses and verification details are in Distributions/README.en.md.

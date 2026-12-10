@@ -1,0 +1,210 @@
+[
+  {
+    "case": "01-S9",
+    "software_version": "1.7.0",
+    "input_file": "Videos/01-S9/s9-original.mp4",
+    "input_media": {
+      "frames": 67,
+      "width": 720,
+      "height": 576,
+      "duration_s": 2.68,
+      "codec": "h264"
+    },
+    "preview_file": "Videos/01-S9/s9-tracking.mp4",
+    "preview_media": {
+      "frames": 67,
+      "width": 1008,
+      "height": 442,
+      "duration_s": 2.68,
+      "codec": "h264"
+    },
+    "frames": 67,
+    "frames_with_position": 67,
+    "input_sha256": "755318267861d24a192f8a06b41aa2c9eb20d7edecff2be3894300ea4733e4e6",
+    "trajectory_sha256": "0c9cf3bae03812ae65c222cf44f6d952142d910d45c1c160cb03d1bba04cd200",
+    "trajectory": "Reference/01-S9/trajectory.csv",
+    "geometry": "Reference/01-S9/geometry.json",
+    "turns_sha256": "32432a3bf057f941ff89842b31dceb8569888fd5842f8731929f94b4a01e9153",
+    "english_reference_trajectory": "Reference/EN/01-S9/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/01-S9/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "dc037bc28845254ca2a4deec36bac5b8fb25f06b2d3feb46fe01f20c0aedff38",
+      "RU": "0c9cf3bae03812ae65c222cf44f6d952142d910d45c1c160cb03d1bba04cd200"
+    },
+    "english_preview_file": "Videos/01-S9/s9-tracking-EN.mp4",
+    "english_preview_sha256": "4293dce8e65db8e49ebdd6cd76760b25b38069d7afe7eee8064b9dafee2c6223"
+  },
+  {
+    "case": "02-Cory",
+    "software_version": "1.7.0",
+    "input_file": "Videos/02-Cory/cory-original.mp4",
+    "input_media": {
+      "frames": 3857,
+      "width": 1280,
+      "height": 720,
+      "duration_s": 129.496679,
+      "codec": "h264"
+    },
+    "preview_file": "Videos/02-Cory/cory-tracking.mp4",
+    "preview_media": {
+      "frames": 3857,
+      "width": 1008,
+      "height": 348,
+      "duration_s": 129.498122,
+      "codec": "h264"
+    },
+    "frames": 3857,
+    "frames_with_position": 3515,
+    "input_sha256": "3d68726b337b26577e7f5cf2a334e7e6808ac5522d6696066bb4926bfff4c495",
+    "trajectory_sha256": "669fe40a511f2ff26378458201fbf5a495e93143e0758867a2e377cabc53cac3",
+    "trajectory": "Reference/02-Cory/trajectory.csv",
+    "geometry": "Reference/02-Cory/geometry.json",
+    "turns_sha256": "f0851704ed82b0cc3e1d5373bbb3c8a1e73ed03dfa28fe34fa16776d1dc5841b",
+    "english_reference_trajectory": "Reference/EN/02-Cory/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/02-Cory/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "8e1249ccd952e5d61b174abdc65faed52edc6c999cefd1a1693208101f3be9a8",
+      "RU": "669fe40a511f2ff26378458201fbf5a495e93143e0758867a2e377cabc53cac3"
+    },
+    "english_preview_file": "Videos/02-Cory/cory-tracking-EN.mp4",
+    "english_preview_sha256": "f2bcad7a2573beedcbda7b1fbec592f6807456a1d78821102c5cfb143dcde6e5"
+  },
+  {
+    "case": "03-Danio-turn",
+    "software_version": "1.7.0",
+    "input_file": "Videos/03-Danio-turn/turn-original.mp4",
+    "input_media": {
+      "frames": 900,
+      "width": 864,
+      "height": 480,
+      "duration_s": 60.0,
+      "codec": "h264"
+    },
+    "preview_file": "Videos/03-Danio-turn/turn-tracking.mp4",
+    "preview_media": {
+      "frames": 900,
+      "width": 1728,
+      "height": 544,
+      "duration_s": 60.0,
+      "codec": "h264"
+    },
+    "frames": 900,
+    "frames_with_position": 891,
+    "input_sha256": "622418bc8962d5d402523769f3ef3dccad22d4eba21ad10236ebf0018be96a16",
+    "trajectory_sha256": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4",
+    "trajectory": "Reference/03-Danio-turn/trajectory.csv",
+    "geometry": "Reference/03-Danio-turn/geometry.json",
+    "turns_sha256": "4d40dfcbfdb69e4686d9d68f474aa93e66d41565cde29daf799c2371ae4ae157",
+    "english_reference_trajectory": "Reference/EN/03-Danio-turn/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/03-Danio-turn/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4",
+      "RU": "f852f2c44edc5c8fbb764aeef40089b3789c33e439a49e168e8e182bddbb46f4"
+    },
+    "english_preview_file": "Videos/03-Danio-turn/turn-tracking-EN.mp4",
+    "english_preview_sha256": "4221061c6884aaa54c12beec057fef7ba2468a6a1432523d5fa59bfc9d74e889"
+  },
+  {
+    "case": "04-Danio-slow-swim",
+    "software_version": "1.7.0",
+    "input_file": "Videos/04-Danio-slow-swim/slow-swim-original.mp4",
+    "input_media": {
+      "frames": 1440,
+      "width": 864,
+      "height": 480,
+      "duration_s": 60.0,
+      "codec": "h264"
+    },
+    "preview_file": "Videos/04-Danio-slow-swim/slow-swim-tracking.mp4",
+    "preview_media": {
+      "frames": 1440,
+      "width": 1728,
+      "height": 544,
+      "duration_s": 60.0,
+      "codec": "h264"
+    },
+    "frames": 1440,
+    "frames_with_position": 1370,
+    "input_sha256": "9193434103be242cea2e43782977118da9d76c149fbe085f5ff39e5949a241a9",
+    "trajectory_sha256": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb",
+    "trajectory": "Reference/04-Danio-slow-swim/trajectory.csv",
+    "geometry": "Reference/04-Danio-slow-swim/geometry.json",
+    "turns_sha256": "4abab471159514fe264e2279de8ddbee4e8c4009f18256c33a4d847db8874640",
+    "english_reference_trajectory": "Reference/EN/04-Danio-slow-swim/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/04-Danio-slow-swim/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb",
+      "RU": "b7fd934883da5746509ff08e9a500b727c4f95f3d33fca8e899a59e2563b1fbb"
+    },
+    "english_preview_file": "Videos/04-Danio-slow-swim/slow-swim-tracking-EN.mp4",
+    "english_preview_sha256": "29a01741b2814af39245f0ed152d216a02723ca4f5a07555fa3b6463c44b7ee5"
+  },
+  {
+    "case": "05-Liu-S2-standard",
+    "software_version": "1.7.0",
+    "input_file": "Videos/05-Liu-S2/liu-s2-original.mp4",
+    "input_media": {
+      "frames": 756,
+      "width": 352,
+      "height": 288,
+      "duration_s": 30.24,
+      "codec": "mpeg4"
+    },
+    "preview_file": "Videos/05-Liu-S2/liu-s2-tracking.mp4",
+    "preview_media": {
+      "frames": 756,
+      "width": 1136,
+      "height": 498,
+      "duration_s": 30.24,
+      "codec": "h264"
+    },
+    "frames": 756,
+    "frames_with_position": 756,
+    "input_sha256": "98b6a14ac90cbfbcefbf29154b67e8018cc56d6f590261ad07aedf124d0e08fa",
+    "trajectory_sha256": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75",
+    "trajectory": "Reference/05-Liu-S2-standard/trajectory.csv",
+    "geometry": "Reference/05-Liu-S2-standard/geometry.json",
+    "english_reference_trajectory": "Reference/EN/05-Liu-S2-standard/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/05-Liu-S2-standard/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75",
+      "RU": "144c589d5a21e6ba343cdb61c6e8cd0e01b6f7d975da4003279d4fe10b511b75"
+    },
+    "english_preview_file": "Videos/05-Liu-S2/liu-s2-tracking.mp4",
+    "english_preview_sha256": "ab6140a8097b41fc3564449e5b3d9a64bff90711bc7938260a4848ad5e931474"
+  },
+  {
+    "case": "05-Liu-S2-silhouette",
+    "software_version": "1.7.0",
+    "input_file": "Videos/05-Liu-S2/liu-s2-original.mp4",
+    "input_media": {
+      "frames": 756,
+      "width": 352,
+      "height": 288,
+      "duration_s": 30.24,
+      "codec": "mpeg4"
+    },
+    "preview_file": "Videos/05-Liu-S2/liu-s2-tracking.mp4",
+    "preview_media": {
+      "frames": 756,
+      "width": 1136,
+      "height": 498,
+      "duration_s": 30.24,
+      "codec": "h264"
+    },
+    "frames": 756,
+    "frames_with_position": 709,
+    "input_sha256": "98b6a14ac90cbfbcefbf29154b67e8018cc56d6f590261ad07aedf124d0e08fa",
+    "trajectory_sha256": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957",
+    "trajectory": "Reference/05-Liu-S2-silhouette/trajectory.csv",
+    "geometry": "Reference/05-Liu-S2-silhouette/geometry.json",
+    "english_reference_trajectory": "Reference/EN/05-Liu-S2-silhouette/trajectory.csv",
+    "english_reference_geometry": "Reference/EN/05-Liu-S2-silhouette/geometry.json",
+    "trajectory_sha256_by_language": {
+      "EN": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957",
+      "RU": "470796baef7a70f42d5da21433a0990435f3e1757b8b80375f844462344bf957"
+    },
+    "english_preview_file": "Videos/05-Liu-S2/liu-s2-tracking.mp4",
+    "english_preview_sha256": "ab6140a8097b41fc3564449e5b3d9a64bff90711bc7938260a4848ad5e931474"
+  }
+]

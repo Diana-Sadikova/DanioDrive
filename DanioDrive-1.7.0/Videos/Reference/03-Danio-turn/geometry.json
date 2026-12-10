@@ -1,0 +1,12 @@
+{
+  "ring_silhouette": false,
+  "center_x_px": 449.0,
+  "center_y_px": 253.0,
+  "radius_px": 163.2,
+  "program": "DanioDrive",
+  "version": "1.7.0",
+  "source_file": "turn-original.mp4",
+  "arena": "ring",
+  "frame_width": 864,
+  "frame_height": 480
+}

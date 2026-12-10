@@ -1,0 +1,22 @@
+{
+  "ring_silhouette": true,
+  "center_x_px": 323.2,
+  "center_y_px": 291.4626589595376,
+  "radius_px": 120.99999999999999,
+  "program": "DanioDrive",
+  "version": "1.7.0",
+  "source_file": "s9-original.mp4",
+  "arena": "ring",
+  "frame_width": 720,
+  "frame_height": 576,
+  "contour_2": {
+    "shape": "ellipse",
+    "coords_px": [
+      331.5,
+      294.5,
+      232.5,
+      252.5
+    ],
+    "search_margin_px": 8.0
+  }
+}

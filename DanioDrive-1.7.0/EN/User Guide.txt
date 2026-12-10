@@ -1,0 +1,80 @@
+DanioDrive 1.7.0
+English edition
+
+GETTING STARTED
+
+On 64-bit Windows 10 or 11, open README.md and follow “Run from source”. For subsequent sessions, run this command from the same folder in PowerShell.
+
+    .\.venv\Scripts\python.exe .\Components\danio.py
+
+A locally built English installer creates the Start menu shortcut “DanioDrive (EN)”.
+
+Click “Open video…” and select an overhead recording containing one fish. Supported containers include AVI, WMV, MP4, MKV and MOV with a readable video stream and usable frame times. Choose the arena, check its boundaries on the first frame, then click “Process recording”. The “Result folder” button opens the output. Installed copies use Documents\Danio Fish Movement\Results. When running from source, Results is next to the application.
+
+ANNULAR ARENA
+
+Check that the green circle follows the central insert. Adjust its center and radius in original-frame pixels. The default tracking method chooses a background with similar lighting for each frame. Inspect the marker near arena markings, reflections and stationary fish.
+
+“Track dark fish silhouette” is optional and initially off. Try it when the body is dark relative to the surrounding water. Compare the two modes on the same short recording with identical contours. In “Tracking preview.avi”, check the same frames and watch for the marker moving onto wall markings. Use the default method on recordings where it follows the fish more reliably.
+
+The silhouette mode measures local darkness and contrast against the recording background. The marker tends toward the thick, dark part of the body. The program aligns frames and splits the track at jumps. A sequence under 0.5 s can be retained when both detectors agree on at least three consecutive frames spanning at least 0.10 s. Gaps separate sequences. Reflections, text and dark boundary edges may cause misplaced or missing detections.
+
+SQUARE ARENA
+
+Click the four inner arena corners in perimeter order, starting at any corner. “Undo point” removes the most recent corner. Choose “Darker than background” or “Lighter than background”. For a darker fish, “Track dark fish silhouette” looks for an elongated dark body and its contrast against the background. The checkbox starts off for new recordings. It works with either camera setting. Choosing “Lighter than background” clears and disables it. To compare detections, keep the arena and camera settings fixed and process the same recording once in each mode. Geometry.json saves the square setting in dark_silhouette. A result from an older version that lacks the setting opens in the standard mode. The wall band defaults to 20% of the side length. The overlap of two wall bands is a corner. Check the displayed lines, then click “Process recording”. The included “Square - dark model.avi” in Examples is suitable for a first trial with the default dark polarity and 20% band.
+
+Use “Fixed camera” when the walls stay at the same image coordinates throughout the video. For a shifting arena, leave it off for automatic registration. If part of the fish projects beyond Contour 1, enter a “Search margin beyond Contour 1, px”. For example, 4 extends the search by four original pixels, up to the image boundary. The purple line shows the search limit. Contour 1 and the band width still define center, wall and corner zones. Each newly opened video starts with automatic alignment and a margin of zero.
+
+OPTIONAL CONTOUR 2
+
+Click “Contour 2…” and drag diagonally across its bounding box on the first frame. In the annular arena this draws an ellipse; in the square arena it draws a quadrilateral. Select the coordinates to adjust. Left and right arrows change X, up and down arrows change Y. Use the minus and plus buttons for ellipse radii. Each click changes the value by one original pixel. Hold the button to repeat. Click “Apply” to keep it or “Remove contour” to clear it.
+
+“Search margin beyond line, px” defaults to 8 in the Contour 2 editor. The second contour and this margin define the outer search limit. The central insert still limits the inner edge of the annular search. In the square, a detection outside Contour 1 is assigned to the extension of the nearest wall or corner zone. The trajectory reports “Inside”, “On contour” (within 0.5 pixel) or “Outside contour” relative to Contour 2. Missing detections have an empty field. These positions describe the overhead projection. In the ring, Contour 2 can also supply the outer wall for the proximity analysis.
+
+Use Contour 2 cautiously in the square arena. First process a representative video with Contour 1 alone. Then add Contour 2 and repeat with all other settings unchanged. Compare identical frames near the walls and corners. Use one contour if the second causes more misses or draws the marker to image edges.
+
+SAVED RESULTS
+
+Each processing run has its own folder. Keep the whole folder together when moving a result.
+
+• Tracking preview.avi shows the source frames and tracking marker. GAP indicates a missing detection. Use the frame buttons for fast fish.
+• Trajectory.csv contains the frame number, original time, continuous segment, pixel coordinates, step duration and step length. x_frame_px and y_frame_px are source-image coordinates. x_px and y_px are relative to the stabilized arena. Empty coordinates indicate a gap.
+• Geometry.json records the source filename, frame size, program version, arena and contours. Square settings include polarity, registration mode, band width and search margin.
+• Arena zones.csv reports time and fraction of observation in the center, wall and corner zones. Zone transitions.csv gives the time and direction of each boundary crossing. The step between two adjacent observed positions is used. Gaps interrupt a trajectory. Jitter at a zone boundary can produce repeated crossings. Counts include transitions at the start of the selected interval and exclude transitions at its end.
+• Automatic reversals.csv (ring) and Square arena turns.csv (square) store original candidates. Unmarked patches.avi provides small original image patches for hiding the marker during review. Manual reversal review.sqlite3 stores review decisions. Events.sqlite3 stores user-annotated interventions.
+
+MEASUREMENTS AND UNITS
+
+Click “Open result…” and choose Trajectory.csv. Enter the start and end times and click “Calculate”, or use “Full recording”. Path length and speed initially use pixels and pixels per second. To scale the plot, enter the recording-specific calibration in “Pixels/cm”. Enter the calibration again when reopening the result. Each table heading gives the unit used by that table.
+
+Observed time sums steps with a continuous detected position. Mean speed divides path length by observed time, including pauses. “Swimming bouts” describes movement periods separately. Coverage alone does not establish localization accuracy. Verify the marker on the video.
+
+The common views include trajectory and speed, pauses, swimming bouts, measures by minute, and events. In “Pauses”, a double-click opens the video shortly before an episode. Start and end boundary labels distinguish state changes from gaps and recording or selection boundaries. A pause measures near-stationary position. The program does not directly measure tail beats. Minutes are counted from the start of the source recording. Pause frequency uses observed time. Use “Events” to mark an intervention between two frames and compare adjacent time windows, with gaps and marked obstructions excluded.
+
+Annular measurements also include clockwise and counterclockwise swimming, eight image sectors, proximity to inner and outer walls, reversals, complete laps and partial arcs. Wall proximity is estimated in the image plane and can vary with swimming depth. Each click on a table or plot export button saves the selected interval where indicated.
+
+REVERSALS AND MANUAL REVIEW
+
+In the ring the program detects a sustained change in travel direction within a continuous swimming bout. A transition longer than 0.50 s and no longer than 1.05 s is offered for review and initially excluded from the automatic count. Shorter qualifying transitions can count even when turn side is undetermined. Travel direction around the ring and the side toward which the fish bends are separate observations.
+
+1. Open “Reversals”. Click “Save automatic results…” for the selected interval and original candidate list. “Review uncertain events” opens the review queue. You can also double-click a row. Step through frames with the arrows, change playback speed and use “Hide marker” to inspect the original fish image.
+2. For manual scoring, locate the first visible body bend followed by the new direction of travel. Judge left or right relative to the fish's incoming direction. Select “Undetermined” if you cannot resolve the side. Select a row and click “Confirm at this frame” to correct that candidate. Use “Add reversal at this frame” to record another reversal in the same clip.
+3. “Reject selected” rejects one candidate. “Leave uncertain” records uncertainty about the event itself. “No reversals in clip” rejects all displayed candidates after confirmation. “Undo manual edit” restores an automatic candidate or removes a manually added entry.
+4. To add a missed event anywhere in a recording, go to “Video”, choose the frame and click “Mark reversal at this frame…”, then “Add reversal at this frame”. When the fish bends in place, inspect the frames that follow to establish whether it swam back.
+5. Each decision is saved with the result. To resume another day, open Trajectory.csv or an exported reversal report. A report contains a link to the result. If the folder moved, select its trajectory when prompted. “Save both results…” exports the automatic and reviewed totals together with individual frame decisions. The batch summary, “By minute” and “Events” use the original trajectory candidates.
+
+SQUARE TURNS
+
+“Turns” lists the candidate time, maneuver type, heading change and turn side relative to incoming travel. The automatic frame represents a local maximum change in heading. A turn in place with little body-center displacement may be added manually. Double-click a candidate or select “Mark turn at this frame…” from Video. Use “Confirm at this frame” or “Add at this frame”. “Save both results…” exports counts of turns and reversals separately and includes individual decisions. Manually added events have no automatic angle. Edited candidates retain their original angle. Minute and intervention summaries count automatic candidates classified as reversals.
+
+The four corners map image positions to the square plane. Incoming and outgoing headings use 0.25 s arms, each with displacement of at least 1.2% of side length. Position smoothing uses weights 1, 2 and 1 at offsets of −0.04, 0 and +0.04 s. Consecutive local heading changes of at least 20° form an episode. The overall change is a turn from 45° to below 150°, and a reversal from 150° upward. Gaps, new segments and time steps longer than 0.25 s split observations. At 170° or more, lateral separation below 0.8% of the side leaves the side undetermined. These are trajectory-based pilot thresholds.
+
+BATCH PROCESSING
+
+Click “Annular video batch…” and select a folder. Review the first-frame thumbnails. Click a thumbnail or “Edit” to adjust a recording's contours and silhouette setting. Click “Process all” to start the queue. Elapsed and estimated remaining times are shown. Reopen the same batch folder to continue. Summary.csv lists the measures and processing time for each recording.
+
+Manual frame positions
+
+Open a saved result and select the Video tab. Click Edit fish position. If prompted, select the original video. The same tab displays its clean frames. A green circle marks the automatic position. Click the trunk midpoint to add a pink cross. Use Left and Right to step, or enter a frame number (starting at 1) and press Enter. Click again to replace the selected point. Restore automatic position restores the original position or gap on this frame. Finish editing returns to the tracking preview.
+
+Each click saves immediately to Corrected trajectory.csv in the result folder. Reopen it via Open result to jump to the first edited frame. Each row gives the effective and original automatic coordinates in source pixels (origin at top left), plus position_source (manual, automatic or missing). When editing a Russian result, the file and status values keep their Russian names. Positions on other frames are preserved. Graphs, path length, speed, zones, pauses and automatic turns continue to use the automatic trajectory. The saved tracking preview shows the original automatic analysis.

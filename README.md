@@ -1,5 +1,5 @@
 # DanioDrive 1.7.0
-
+[![DOI](https://zenodo.org/badge/github/1491111229.svg)](https://doi.org/10.5281/zenodo.25062602)
 DanioDrive tracks one fish in overhead video of an annular or square arena.
 
 **[Open the illustrated user guide](User-Guide.en.pdf)** · [Русское руководство](User-Guide.ru.pdf)
